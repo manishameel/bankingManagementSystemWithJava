@@ -1,0 +1,22 @@
+
+# Compiled Java files
+out/
+*.class
+
+# JDBC driver
+lib/*.jar
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Private database configuration
+config.properties
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
