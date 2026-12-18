@@ -1,6 +1,6 @@
 # Banking Management System
 
-A desktop Banking Management System based on the supplied project outline.
+A desktop Banking Management System .
 
 ## Technologies 
 - Frontend: Java Swing
